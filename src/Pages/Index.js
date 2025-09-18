@@ -1,7 +1,14 @@
 function Index(props){
-    return(
-        <h1>Welcome to Index Page</h1>
-    )
+    if (props.people) {
+        return props.people.map(person => (
+            <div className="person" key={person._id}>
+                <h1> {person.name} </h1>
+
+            </div>
+        ))
+    }
+        
+    return <h1>Loading...</h1>
 };
 
 export default Index;
