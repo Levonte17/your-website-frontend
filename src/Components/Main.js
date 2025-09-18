@@ -1,6 +1,15 @@
+import Index from '../Pages/Index';
+import Show from '../Pages/Show';
+import { Routes, Route } from 'react-router-dom';
+
 function Main (props) {
     return(
-        <h1>Welcome to Main Components</h1>
+        <main>
+            <Routes>
+                <Route path='/' element={<Index />} />
+                <Route path='/People/:id' element={<Show />} />
+            </Routes>
+        </main>
     )
 };
 
