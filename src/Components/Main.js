@@ -21,7 +21,6 @@ function Main (props) {
     useEffect(() => {
         getData();
     }, []);
-
     return(
         <main>
             <Routes>
